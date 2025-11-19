@@ -1,0 +1,16 @@
+{
+    "@@locale": "fr",
+    "helloWorld": "Bonjour le monde !",
+    "loginTitle": "Prêt à vous organiser ?",
+    "loginSubtitle": "Rejoignez-nous et gérez vos tâches de manière collaborative.",
+    "loginButton": "Se connecter",
+    "loginInvalidCredentialsError": "Email ou mot de passe invalide.",
+    "inputEmailLabel": "Email",
+    "inputEmailHint": "Entrez votre email",
+    "inputPasswordLabel": "Mot de passe",
+    "inputPasswordHint": "Entrez votre mot de passe",
+    "formFieldEmptyError": "Ce champ ne peut pas être vide.",
+    "emailIncorrectError": "L'email n'est pas valide.",
+    "passwordTooShortError": "Le mot de passe est trop court.",
+    "passwordWeakError": "Le mot de passe est trop faible."
+}

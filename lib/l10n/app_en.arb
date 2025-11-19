@@ -1,0 +1,55 @@
+{
+    "@@locale": "en",
+    "helloWorld": "Hello World!",
+    "@helloWorld": {
+        "description": "The conventional newborn programmer greeting"
+    },
+    "loginTitle": "Ready to get organized ?",
+    "@loginTitle": {
+        "description": "Title on the login screen"
+    },
+    "loginSubtitle": "Join us and manage your tasks collaboratively.",
+    "@loginSubtitle": {
+        "description": "Subtitle on the login screen"
+    },
+    "loginButton": "Login",
+    "@loginButton": {
+        "description": "Text for the login button"
+    },
+    "loginInvalidCredentialsError": "Invalid email or password.",
+    "@loginInvalidCredentialsError": {
+        "description": "Error message when login credentials are invalid"
+    },
+    "inputEmailLabel": "Email",
+    "@inputEmailLabel": {
+        "description": "Label for the email input field"
+    },
+    "inputEmailHint": "Enter your email",
+    "@inputEmailHint": {
+        "description": "Hint text for the email input field"
+    },
+    "inputPasswordLabel": "Password",
+    "@inputPasswordLabel": {
+        "description": "Label for the password input field"
+    },
+    "inputPasswordHint": "Enter your password",
+    "@inputPasswordHint": {
+        "description": "Hint text for the password input field"
+    },
+    "formFieldEmptyError": "This field cannot be empty.",
+    "@formFieldEmptyError": {
+        "description": "Error message when the field is empty"
+    },
+    "emailIncorrectError": "Email is not valid.",
+    "@emailIncorrectError": {
+        "description": "Error message when the email format is incorrect"
+    },
+    "passwordTooShortError": "Password is too short.",
+    "@passwordTooShortError": {
+        "description": "Error message when the password is too short"
+    },
+    "passwordWeakError": "Password is too weak.",
+    "@passwordWeakError": {
+        "description": "Error message when the password is too weak"
+    }
+}
